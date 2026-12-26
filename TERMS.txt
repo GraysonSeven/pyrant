@@ -1,0 +1,22 @@
+PYRANT - TERMS AND SAFETY
+
+1. Safety comes first
+A laser engraver can blind people for life, burn skin, start a fire and make toxic smoke.
+- Never leave the laser alone while it is on. Keep a fire extinguisher within reach.
+- Everybody in the room wears glasses made for the wavelength of the laser, or the laser is closed in.
+- Extract the smoke. Never cut or engrave PVC, vinyl or other material with chlorine: the smoke is toxic and destroys the machine.
+- Keep children and animals away. Know where the power switch of the laser is: it is the only sure way to stop it.
+- Follow the manual of your laser and the laws of your country.
+Pyrant checks jobs before they start and has a Stop button. That does not replace any of the above. Software, cables and controllers can fail.
+
+2. What you may do
+You may use Pyrant free of charge, for yourself and for your business, on as many computers as you like. What you make with it is yours.
+You may pass on the unchanged installer free of charge. You may not sell Pyrant or pass on a changed version as Pyrant.
+Parts made by others have their own licences; they are in the folder "licences" and under Help > About.
+
+3. No warranty
+Pyrant is provided "as is", without warranty of any kind. As far as the law allows, its makers are not liable for damage to people, machines, material or data that comes from using it or from not being able to use it. You are responsible for your machine, your settings and what you burn. Where the law of your country gives you rights that cannot be excluded, they stay.
+
+4. Your data
+Your designs, photos and settings stay on your computer. Pyrant has no account, no advertising and no usage tracking. It connects to the internet only to ask GitHub whether there is a new version, which you can switch off under Help > Version and updates, and to download that version when you press the button. GitHub then sees your internet address, as every web page does.
+If you connect an AI app such as Claude Desktop, that app receives what it reads from your design, pictures included, under the terms of its maker.
